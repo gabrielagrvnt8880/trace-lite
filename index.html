@@ -1,66 +1,18 @@
 <!doctype html>
 <html lang="en">
   <head>
-    <meta charset="utf-8" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src https://api.github.com; base-uri 'none'; form-action 'none'"
-    />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content="default-src &#39;none&#39;; script-src &#39;self&#39;; style-src &#39;self&#39;; img-src &#39;self&#39; data:; connect-src https://api.github.com; base-uri &#39;none&#39;; form-action &#39;none&#39;">
+
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="referrer" content="no-referrer" />
     <meta name="robots" content="noindex" />
-    <title>TRACE Lite connection test</title>
-    <link rel="stylesheet" href="./style.css" />
-    <script type="module" src="./probe.js"></script>
+    <link rel="icon" href="data:," />
+    <title>TRACE Lite</title>
+    <script type="module" crossorigin src="./assets/index-C3_6gL_M.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-BGwT2OiT.css">
   </head>
   <body>
-    <main>
-      <h1>TRACE Lite connection test</h1>
-      <p>
-        This page checks that a browser can read a private repo. The token is kept in memory only and
-        is gone when the page is closed or reloaded.
-      </p>
-
-      <form id="probe-form">
-        <label for="repo">Repository</label>
-        <input
-          id="repo"
-          type="text"
-          placeholder="owner/name"
-          autocomplete="off"
-          autocapitalize="none"
-          spellcheck="false"
-          required
-        />
-
-        <label for="branch">Branch</label>
-        <input
-          id="branch"
-          type="text"
-          value="dev"
-          autocomplete="off"
-          autocapitalize="none"
-          spellcheck="false"
-          required
-        />
-
-        <label for="token">Token</label>
-        <input
-          id="token"
-          type="password"
-          autocomplete="off"
-          autocapitalize="none"
-          spellcheck="false"
-          required
-        />
-
-        <button id="run" type="submit">Run test</button>
-      </form>
-
-      <h2>Results</h2>
-      <ol id="results" aria-live="polite"></ol>
-      <p id="summary" role="status"></p>
-      <noscript><p>This test needs JavaScript.</p></noscript>
-    </main>
+    <div id="root"></div>
   </body>
 </html>
